@@ -69,7 +69,7 @@ footer { margin-top: 76px; padding: 26px 0 40px; border-top: 1px solid rgb(255 2
 </main>
 <footer><div class="wrap"><p>Made by ILoveTheDabs. Not made by or connected to the companies behind these games.</p><p><a href="https://github.com/deerlux25/antler-mods-">Antler Mods on GitHub</a></p></div></footer>
 <script>
-const NAMES = {"forest": "Sons of the Forest", "sims": "The Sims 4", "zomboid": "Project Zomboid", "repo": "R.E.P.O.", "tekkit": "Tekkit 2", "minecraft": "Minecraft with Fabric", "rust": "Rust servers"};
+const NAMES = {"forest": "Sons of the Forest", "sims": "The Sims 4", "zomboid": "Project Zomboid", "repo": "R.E.P.O.", "peak": "PEAK", "surroundead": "SurrounDead", "scam": "Scam With Your Friends", "tekkit": "Tekkit 2", "minecraft": "Minecraft with Fabric", "rust": "Rust servers"};
 function list(mods) {
   const box = document.getElementById('games');
   box.replaceChildren(...Object.keys(NAMES).filter((g) => mods.some((m) => m[0] === g)).map((g) => {
@@ -83,7 +83,7 @@ function list(mods) {
     div.append(h, ul); return div;
   }));
 }
-list([["tekkit", "Abandoned Bunkers", 0], ["minecraft", "Any Shape Portals", 0], ["tekkit", "Auto Tool Switch", 0], ["minecraft", "Crying Rift", 0], ["minecraft", "Easy Waypoints", 0], ["forest", "Sons of the Forest Trainer", 0], ["tekkit", "Growth Wand", 0], ["minecraft", "Kush Craft", 1], ["tekkit", "Magnet Charms", 0], ["minecraft", "Massive Food Pack", 0], ["tekkit", "Mob Thieves", 0], ["minecraft", "Mouse Inventory Fix", 0], ["tekkit", "Mouse Inventory Fix for Tekkit 2", 0], ["tekkit", "Nuclear Missile Launcher", 0], ["zomboid", "Project Zomboid Mod Menu", 0], ["repo", "REPO Mod Menu", 0], ["rust", "Rust Air Grab Plugin", 0], ["sims", "The Sims 4 Menu", 0], ["minecraft", "Smoke Shop", 1], ["tekkit", "Tekkit Menu", 0], ["tekkit", "Trash Can", 0], ["tekkit", "Treants", 0], ["tekkit", "Void Rift", 0], ["tekkit", "Voidstorm Shield", 0]]);
+list([["tekkit", "Abandoned Bunkers", 0], ["minecraft", "Any Shape Portals", 0], ["tekkit", "Auto Tool Switch", 0], ["minecraft", "Crying Rift", 0], ["minecraft", "Easy Waypoints", 0], ["forest", "Sons of the Forest Trainer", 0], ["tekkit", "Growth Wand", 0], ["minecraft", "Kush Craft", 1], ["tekkit", "Magnet Charms", 0], ["minecraft", "Massive Food Pack", 0], ["tekkit", "Mob Thieves", 0], ["minecraft", "Mouse Inventory Fix", 0], ["tekkit", "Mouse Inventory Fix for Tekkit 2", 0], ["tekkit", "Nuclear Missile Launcher", 0], ["zomboid", "Project Zomboid Mod Menu", 0], ["repo", "REPO Mod Menu", 0], ["peak", "PEAK Mod Menu", 0], ["surroundead", "SurrounDead Mod Menu", 0], ["scam", "Scam With Your Friends Mod Menu", 0], ["rust", "Rust Air Grab Plugin", 0], ["sims", "The Sims 4 Menu", 0], ["minecraft", "Smoke Shop", 1], ["tekkit", "Tekkit Menu", 0], ["tekkit", "Trash Can", 0], ["tekkit", "Treants", 0], ["tekkit", "Void Rift", 0], ["tekkit", "Voidstorm Shield", 0]]);
 // Keeps the page current by itself: the mods come from the live list, the download from the newest release.
 fetch('https://raw.githubusercontent.com/deerlux25/antler-mods-/main/catalog.signed.json').then((r) => r.json()).then((j) => {
   const c = JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(j.payload), (x) => x.charCodeAt(0))));
